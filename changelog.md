@@ -6,3 +6,4 @@
 # Add click heatmap endpoint
 # Add referrer tracking
 # Add browser stats endpoint
+# Add country stats endpoint
