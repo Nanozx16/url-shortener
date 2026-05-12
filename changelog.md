@@ -12,3 +12,4 @@
 # Add user profile endpoint
 # Add password change endpoint
 # Add account deletion endpoint
+# Add admin dashboard endpoints
