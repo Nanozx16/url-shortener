@@ -11,3 +11,4 @@
 # Add URL update endpoint
 # Add user profile endpoint
 # Add password change endpoint
+# Add account deletion endpoint
