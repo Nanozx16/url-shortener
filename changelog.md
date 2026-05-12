@@ -14,3 +14,4 @@
 # Add account deletion endpoint
 # Add admin dashboard endpoints
 # Improve error handling
+# Add input sanitization
