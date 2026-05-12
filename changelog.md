@@ -7,3 +7,4 @@
 # Add referrer tracking
 # Add browser stats endpoint
 # Add country stats endpoint
+# Add URL search endpoint
