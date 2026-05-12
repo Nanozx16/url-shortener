@@ -5,3 +5,4 @@
 # Add URL preview endpoint
 # Add click heatmap endpoint
 # Add referrer tracking
+# Add browser stats endpoint
