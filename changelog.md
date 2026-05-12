@@ -8,3 +8,4 @@
 # Add browser stats endpoint
 # Add country stats endpoint
 # Add URL search endpoint
+# Add URL update endpoint
