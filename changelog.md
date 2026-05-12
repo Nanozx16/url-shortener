@@ -4,3 +4,4 @@
 # Add response caching
 # Add URL preview endpoint
 # Add click heatmap endpoint
+# Add referrer tracking
