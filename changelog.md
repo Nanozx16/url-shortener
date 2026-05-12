@@ -2,3 +2,4 @@
 # Add custom error pages
 # Add request logging middleware
 # Add response caching
+# Add URL preview endpoint
