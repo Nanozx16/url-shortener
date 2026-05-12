@@ -3,3 +3,4 @@
 # Add request logging middleware
 # Add response caching
 # Add URL preview endpoint
+# Add click heatmap endpoint
