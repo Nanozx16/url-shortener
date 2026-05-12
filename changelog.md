@@ -10,3 +10,4 @@
 # Add URL search endpoint
 # Add URL update endpoint
 # Add user profile endpoint
+# Add password change endpoint
