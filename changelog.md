@@ -13,3 +13,4 @@
 # Add password change endpoint
 # Add account deletion endpoint
 # Add admin dashboard endpoints
+# Improve error handling
